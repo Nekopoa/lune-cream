@@ -1,23 +1,30 @@
 # Lune Cream
 
-一套自设 AI 娘的形象设计 — an original AI character design by **Nekopoa**, including a three-view reference sheet, a design specification and a portrait. First published 2026-12-04.
+一套自设 AI 娘的形象设计 — an original AI character design by **Nekopoa**, including three-view reference sheets, a design specification and portraits. First published 2026-12-04.
 
-![Three-view reference sheet](three-view.jpg)
+![Three-view reference sheet](art/01/three-view.jpg)
 
 ## Author & License / 作者与授权
 
 - **Author / 作者:** Nekopoa
 - **License / 授权:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — see `LICENSE`.
 
-**EN:** You are free to use, share and adapt this design, including for commercial purposes, as long as you give appropriate credit to **Nekopoa**, link back to this repository, and indicate if changes were made. You may not claim this design as your own original creation.
+**EN:** Use it freely — take the images, adapt them, create with them, even commercially. No link-back and no credit line are required for casual use. Just one request: please don't claim this character design as your own original creation. The author is **Nekopoa**, and this repository is where the design was first published.
 
-**中文：** 你可以自由使用、分享和改编本设计，包括商业用途，条件是：署名原作者 **Nekopoa**、链接回本仓库、并说明是否做过修改。不得将本设计声称为自己的原创作品。
+**中文：** 随便用：拿图、改图、二创、商用都可以，不用回链，也不用特意标注出处。只有一个请求：请不要声称这是你原创的角色。原作者是 **Nekopoa**，这个设计最早就公开在这个仓库里。
 
-## Reference Sheet / 三视图
+## Gallery / 图集
+
+| Set / 图集 | Contents / 内容 |
+| --- | --- |
+| [01](art/01/) | Main design / 主设计 — three-view sheet + portrait below |
+| [02](art/02/) | A softer, painterly take on the same character / 同一角色的柔和画风版，见 art/02/README.md |
+
+## Reference Sheet / 三视图（01）
 
 | Front / 正面 | Side / 侧面 | Back / 背面 |
 | --- | --- | --- |
-| ![Front](front.webp) | ![Side](side.webp) | ![Back](back.webp) |
+| ![Front](art/01/front.webp) | ![Side](art/01/side.webp) | ![Back](art/01/back.webp) |
 
 The back view intentionally carries **no hair accessory** — the accessory is defined by the front and side views only.
 
@@ -35,7 +42,7 @@ Full specification: [DESIGN.md](DESIGN.md)
 
 ## Portrait / 展示图
 
-![Half-body portrait](bust.webp)
+![Half-body portrait](art/01/bust.webp)
 
 The portrait is a style reference for the face and rendering finish. For design and colors, the reference sheet above is authoritative.
 
@@ -49,4 +56,4 @@ The portrait is a style reference for the face and rendering finish. For design 
 
 ---
 
-© 2026 Nekopoa. Released under CC BY 4.0 — please keep the attribution when sharing.
+© 2026 Nekopoa. Released under CC BY 4.0.
