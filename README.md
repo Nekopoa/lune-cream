@@ -19,7 +19,7 @@
 | --- | --- |
 | [01](art/01/) | Main design / 主设计 — three-view sheet + portrait below |
 | [02](art/02/) | A softer, painterly take on the same character / 同一角色的柔和画风版，见 art/02/README.md |
-| [03](art/03/) | Same clean style as the main design, with a star-in-ring hair accessory / 与主设计相同的干净画风，发饰为星嵌金圈版，见 art/03/README.md |
+| [03](art/03/) | Star-in-ring hair accessory, hair in smooth silky masses / 发饰为星嵌金圈版，头发为顺滑绸面版，见 art/03/README.md |
 
 ## Reference Sheet / 三视图（01）
 
@@ -39,9 +39,9 @@ The back view intentionally carries **no hair accessory** — the accessory is d
 | --- | --- | --- |
 | ![Front 03](art/03/front.webp) | ![Side 03](art/03/side.webp) | ![Back 03](art/03/back.webp) |
 
-Set 03 keeps the main design's clean rendering and changes only the hair accessory: a deep-blue four-pointed star set in a thin gold ring with fine spokes, a grey-blue ribbon bow and a fine chain with diamond pendants — no crescent moon. Details: [art/03/README.md](art/03/README.md).
+Set 03 wears the star-in-ring hair accessory — a deep-blue four-pointed star set in a thin gold ring with fine spokes, a grey-blue ribbon bow and a fine chain with diamond pendants, no crescent moon — and renders the hair in very smooth, silky large masses. Details: [art/03/README.md](art/03/README.md).
 
-图集 03 与主设计画风一致，仅发饰不同：深蓝四角星嵌于带细辐线的金圈前，配灰蓝缎带结与菱形垂链，无弯月。
+图集 03 的发饰为星嵌金圈：深蓝四角星嵌于带细辐线的金圈前，配灰蓝缎带结与菱形垂链，无弯月；头发以顺滑的大片绸面质感呈现。
 
 ![Portrait 03](art/03/bust.webp)
 
