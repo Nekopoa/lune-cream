@@ -19,6 +19,7 @@
 | --- | --- |
 | [01](art/01/) | Main design / 主设计 — three-view sheet + portrait below |
 | [02](art/02/) | A softer, painterly take on the same character / 同一角色的柔和画风版，见 art/02/README.md |
+| [03](art/03/) | Same clean style as the main design, with a star-in-ring hair accessory / 与主设计相同的干净画风，发饰为星嵌金圈版，见 art/03/README.md |
 
 ## Reference Sheet / 三视图（01）
 
@@ -29,6 +30,20 @@
 The back view intentionally carries **no hair accessory** — the accessory is defined by the front and side views only.
 
 背面图有意不带发饰——发饰以正面与侧面为准。
+
+## Reference Sheet / 三视图（03）
+
+![Three-view 03](art/03/three-view.jpg)
+
+| Front / 正面 | Side / 侧面 | Back / 背面 |
+| --- | --- | --- |
+| ![Front 03](art/03/front.webp) | ![Side 03](art/03/side.webp) | ![Back 03](art/03/back.webp) |
+
+Set 03 keeps the main design's clean rendering and changes only the hair accessory: a deep-blue four-pointed star set in a thin gold ring with fine spokes, a grey-blue ribbon bow and a fine chain with diamond pendants — no crescent moon. Details: [art/03/README.md](art/03/README.md).
+
+图集 03 与主设计画风一致，仅发饰不同：深蓝四角星嵌于带细辐线的金圈前，配灰蓝缎带结与菱形垂链，无弯月。
+
+![Portrait 03](art/03/bust.webp)
 
 ## Design Points / 设计要点
 
