@@ -1,8 +1,8 @@
 # Set 03 / 图集 03
 
-The same character in the same clean rendering style as the main design, with a different hair accessory: a blue star set in a gold ring instead of the crescent moon.
+The same character with a different hair accessory — a blue star set in a gold ring instead of the crescent moon — and the hair rendered in very smooth, silky large masses.
 
-同一角色、与主设计相同的干净画风，只是发饰不同：以蓝星嵌金圈替代弯月。
+同一角色，发饰不同：以蓝星嵌金圈替代弯月；头发以顺滑的大片绸面质感呈现。
 
 ![Three-view](three-view.jpg)
 
